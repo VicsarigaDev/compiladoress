@@ -1,0 +1,11 @@
+{
+  "name": "Immediate Addressing Demo",
+  "description": "ACC toma valores literales y opera sin consultar memoria.",
+  "initial_memory": {},
+  "program": [
+    {"op": "LOADI", "value": 7},
+    {"op": "ADDI", "value": 5},
+    {"op": "PRINT"},
+    {"op": "HALT"}
+  ]
+}

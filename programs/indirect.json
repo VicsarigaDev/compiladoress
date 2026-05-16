@@ -1,0 +1,13 @@
+{
+  "name": "Indirect Addressing Demo",
+  "description": "La direccion efectiva se obtiene desde otra celda de memoria.",
+  "initial_memory": {
+    "30": 99,
+    "50": 30
+  },
+  "program": [
+    {"op": "LOADIND", "ptr": 50},
+    {"op": "PRINT"},
+    {"op": "HALT"}
+  ]
+}

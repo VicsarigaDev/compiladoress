@@ -1,0 +1,14 @@
+{
+  "name": "Direct Addressing Demo",
+  "description": "ACC lee celdas de memoria por direccion exacta.",
+  "initial_memory": {
+    "20": 40,
+    "21": 2
+  },
+  "program": [
+    {"op": "LOAD", "addr": 20},
+    {"op": "ADD", "addr": 21},
+    {"op": "PRINT"},
+    {"op": "HALT"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Main Animation Style Program",
+  "description": "Combina inmediato, directo e indirecto en una misma ejecucion.",
+  "initial_memory": {
+    "20": 7,
+    "21": 5,
+    "40": 20
+  },
+  "program": [
+    {"op": "LOADI", "value": 10},
+    {"op": "ADD", "addr": 21},
+    {"op": "ADDIND", "ptr": 40},
+    {"op": "PRINT"},
+    {"op": "HALT"}
+  ]
+}
